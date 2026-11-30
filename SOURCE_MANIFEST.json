@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/tangur/CrypAnchor",
+  "retrieved": "2026-11-30",
+  "source_ref": "main (downloaded snapshot; upstream commit not asserted)",
+  "sha256": {
+    "crypanchor/__init__.py": "08def349d872b9b0ae8017e5a450311f3cefc962522ee1e045c599230912fc3d",
+    "crypanchor/core.py": "b82df86bce8e5ca772bc770808884475bfb72662b980383e1403f43fca0add4d",
+    "crypanchor/merkle.py": "354f18fbe5a16426459594cffd11d6f7bd64b4e6651eb676dfbeec4e7851fecd",
+    "LICENSE": "53ab2c186e1e52b73753ccc7e2b1030d57fdf2a0c8af7627b1296b81d14f77c2"
+  },
+  "modifications": {
+    "core.py": "Only changed from .merkle import to from merkle import for a flat repository layout."
+  },
+  "published_sha256": {
+    "core.py": "8ec5489da8a34de7bb63cb1e288daecbc68fd7f9ccb090824da71b179d04193a",
+    "merkle.py": "354f18fbe5a16426459594cffd11d6f7bd64b4e6651eb676dfbeec4e7851fecd",
+    "bank_request_demo.py": "2d8838cf0b77420779bf44c0ed49aeb7bffcc80f68da433f23180cda1d269c14",
+    "LICENSE": "53ab2c186e1e52b73753ccc7e2b1030d57fdf2a0c8af7627b1296b81d14f77c2"
+  }
+}

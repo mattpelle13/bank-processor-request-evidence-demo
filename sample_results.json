@@ -1,0 +1,12 @@
+{
+  "record_count": 12,
+  "run_root": "1ceb0ed7ea8209db0d347e9c8fbde542345ab8cb75119b55d29fa0ddb1498be4",
+  "tests": {
+    "unchanged": true,
+    "post_commit_edit": false,
+    "post_commit_deletion": false,
+    "pre_commit_omission": true
+  },
+  "blockchain_broadcast": false,
+  "source": "https://github.com/tangur/CrypAnchor"
+}
